@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Bhavani Maktala 👋
 
-<!--
-**BhavaniMaktala/BhavaniMaktala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 About Me
+  Final-Year Artificial Intelligence and Machine Learning student at Keshav Memorial Institute of Technology (KMIT), passionate about learning new technologies and building practical software solutions. I enjoy exploring AI, mobile applications, and web development while continuously improving my programming skills.
 
-Here are some ideas to get you started:
+💻 Currently Learning
+  * Java
+  * Python
+  * SQL
+  * Data Structures & Algorithms
+  * Flutter
+  * Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack
+  * Java
+  * Python
+  * HTML
+  * CSS
+  * JavaScript
+  * SQL
+  * Flutter
+  * Git
+  * GitHub
+
+🚀 Featured Projects
+  * 🏥 MedDigitize
+  * 🔧 FixItNow
+  * 📅 Exam Seating Planner
+  * 🤖 Conversational AI Dashboard
+
+🌱 Current Goals
+  * Strengthening my Java and DSA skills
+  * Building real-world software projects
+  * Preparing for Software Engineering opportunities
+  * Learning AI and full-stack development
+
+📫 Connect With Me
+  * LinkedIn
+  * GitHub
+  * Email
