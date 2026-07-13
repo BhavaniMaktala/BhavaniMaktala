@@ -1,6 +1,7 @@
 # Hi, I'm Bhavani Maktala 👋
 
 🎓 About Me
+
   Final-Year Artificial Intelligence and Machine Learning student at Keshav Memorial Institute of Technology (KMIT), passionate about learning new technologies and building practical software solutions. I enjoy exploring AI, mobile applications, and web development while continuously improving my programming skills.
 
 💻 Currently Learning
